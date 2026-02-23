@@ -1,0 +1,6 @@
+nm=input("enter a name\n")
+print(nm)
+r=int(input("enter rollno\n"))
+m=float(input("enter mark\n"))
+print("rollno=",r)
+print("mark=",m)
